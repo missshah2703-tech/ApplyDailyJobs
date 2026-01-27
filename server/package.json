@@ -1,0 +1,25 @@
+{
+  "name": "applydailyjobs-backend",
+  "version": "1.0.0",
+  "description": "ApplyDailyJobs Backend Server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.6.5",
+    "nodemailer": "^6.9.7",
+    "razorpay": "^2.9.2",
+    "axios": "^1.6.2",
+    "googleapis": "^128.0.0"
+  }
+}

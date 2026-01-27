@@ -45,11 +45,11 @@ console.log('[server] OPENAI_API_KEY present:', !!process.env.OPENAI_API_KEY);
 
 const CLIENT_ORIGIN = process.env.CLIENT_ORIGIN || 'http://localhost:5173';
 const SECONDARY_ORIGIN = process.env.CLIENT_ORIGIN_2 || null;
-const allowedOrigins = [CLIENT_ORIGIN, SECONDARY_ORIGIN, 'http://localhost:5173'].filter(Boolean);
+const allowedOrigins = [CLIENT_ORIGIN, SECONDARY_ORIGIN, 'http://localhost:5173', 'http://localhost:8081', 'http://localhost:8082'].filter(Boolean);
 
 console.log('Allowed CORS origins:', allowedOrigins);
 
-// Manual CORS middleware: allow only configured frontend origins
+// Manual CORS middleware for local + production frontends
 app.use((req, res, next) => {
   const origin = req.headers.origin;
   if (origin && allowedOrigins.includes(origin)) {
